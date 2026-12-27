@@ -112,6 +112,8 @@ Overall, the results suggest a potential nonlinear association between gaming se
 
 - `RScript.R` – R code covering exploratory analysis, hypothesis testing, correlation, regression specifications and quadratic model comparison.
 - `Data Dictionary and Summary.xlsx` – Survey questionnaire, variable definitions, response scoring framework, behavioural score calculations and processed dataset.
+- `Data.xlsx` – Dataset to be imported through the R script.
+- `Summary Presentation` – A cheerful presentation made by our group discussing a summarized view of our project and findings.
 
 ## Limitations
 
